@@ -1,0 +1,8 @@
+../Core/Src/control_system.c:20:14:Highest_Input_Temp	3
+../Core/Src/control_system.c:36:14:Highest_Seg_Temp	3
+../Core/Src/control_system.c:51:6:CAN_TransmitAll_SensorData	4
+../Core/Src/control_system.c:90:6:CAN_Transmit_PowerConsumption	2
+../Core/Src/control_system.c:119:6:Set_SwitchEnable	2
+../Core/Src/control_system.c:139:6:Toggle_Status_LEDs	3
+../Core/Src/control_system.c:153:13:ACC_OverCurrent_Handler	1
+../Core/Src/control_system.c:163:6:ACC_Control_Loop	13

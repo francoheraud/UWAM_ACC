@@ -1,0 +1,7 @@
+../Core/Src/can_driver.c:19:19:CAN_InitDriver	1
+../Core/Src/can_driver.c:43:6:CAN_16Bit_Deserializer	2
+../Core/Src/can_driver.c:60:6:CAN_N_Byte_Serializer	5
+../Core/Src/can_driver.c:94:19:CAN_Transmit1	1
+../Core/Src/can_driver.c:111:19:CAN_Transmit2	1
+../Core/Src/can_driver.c:128:19:CAN_Receive1	4
+../Core/Src/can_driver.c:160:6:CAN_Test	1
